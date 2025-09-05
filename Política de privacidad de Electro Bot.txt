@@ -1,0 +1,65 @@
+    Política de Privacidad para Electro Bot
+    
+    **Fecha de última actualización:** 19 de agosto de 2025
+    
+    Esta Política de Privacidad describe cómo Electronic Show maneja la información en relación con
+    nuestro bot de chat en la plataforma Messenger de Facebook.
+    
+    ## 1. ¿Qué información recopilamos?
+    
+    Cuando interactúas con nuestro bot, recopilamos la siguiente información:
+   
+    *   **Información de tu Perfil Público:** Tu nombre y apellido, y foto de perfil, tal como
+    aparecen públicamente en Facebook.
+    *   **Contenido de los Mensajes:** El texto y las imágenes que nos envías directamente durante
+      la conversación.
+    *   **ID de Usuario de Messenger:** Facebook nos proporciona un ID de usuario único y específico
+      de nuestra página para poder responderte. Este ID no nos da acceso a tu perfil personal de
+      Facebook.
+   
+    ## 2. ¿Cómo usamos tu información?
+   
+    Utilizamos la información que nos proporcionas con el único propósito de cumplir con la función
+      del bot, que es:
+   
+    *   **Para responder a tus preguntas:** El contenido de tus mensajes se procesa para entender tu
+      solicitud y generar una respuesta relevante y útil.
+    *   **Para mantener el contexto de la conversación:** El historial reciente de la conversación
+      puede ser utilizado para entender el contexto de nuevas preguntas y dar respuestas coherentes.
+    *   **Para analizar imágenes:** Si adjuntas una imagen, esta se procesa para poder responder a
+      tu pregunta sobre ella.
+   
+    ## 3. Procesamiento y Almacenamiento de Datos
+   
+    La privacidad y seguridad de tus datos es una prioridad.
+   
+    *   **Procesamiento Local:** El contenido de tus mensajes es procesado por un modelo de lenguaje
+      que se ejecuta en un servidor local y privado. **Tus conversaciones no se envían a servicios de
+      terceros externos para su procesamiento.**
+    *   **No Almacenamiento a Largo Plazo:** No almacenamos de forma persistente el historial de tus
+      conversaciones. La información de la conversación se maneja de forma temporal solo para mantener
+      el contexto durante una sesión activa y no se guarda en una base de datos a largo plazo.
+   
+    ## 4. ¿Compartimos tu información?
+   
+    No vendemos, alquilamos ni compartimos tu información personal con terceros para fines de
+      marketing. La única "transferencia" de datos ocurre cuando el contenido de tu mensaje se pasa a
+      nuestro modelo de lenguaje local para generar la respuesta.
+   
+    ## 5. Tus Derechos
+   
+    Tienes control sobre tu información. Puedes gestionar o eliminar tu conversación con nuestro bot
+      directamente en tu interfaz de Messenger eliminando el chat.
+   
+    ## 6. Cambios a esta Política
+   
+    Podemos actualizar esta política de privacidad en el futuro. La fecha de la "última
+      actualización" en la parte superior de esta página indicará cuándo se realizaron los últimos
+      cambios.
+   
+    ## 7. Contacto
+   
+    Si tienes alguna pregunta sobre esta Política de Privacidad, por favor, contáctanos en:
+   
+    electronicshow2020@gmail.com
+   
